@@ -1,0 +1,153 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'poppins' , sans-serif;
+}
+body
+{
+    color: black;
+    background: white;
+}
+.header
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.logo
+{
+    position: relative;
+    font-size: 35px;
+    color: red;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: default;
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+}
+.navbar a
+{
+    display: inline-block;
+    font-size: 25px;
+    color: black;
+    text-decoration: none;
+    font-weight: 500px;
+    margin-left: 25px;
+}
+
+            .container {
+                width: 80%;
+                margin: auto;
+            }
+        
+            .heading1 {
+                text-align: center;
+                font-size: 28px;
+                margin-bottom: 20px;
+            }
+        
+            .Technical-bars {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+        
+            .bar {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+            }
+        
+            .bar i {
+                font-size: 30px;
+            }
+        
+            .info span {
+                font-size: 18px;
+                font-weight: bold;
+            }
+        
+            .progress-line {
+                width: 100%;
+                height: 10px;
+                background: #e0e0e0;
+                border-radius: 5px;
+                position: relative;
+                overflow: hidden;
+            }
+        
+            .progress-line span {
+                display: block;
+                height: 100%;
+                border-radius: 5px;
+                background: darkred;
+                width: 0%;
+                animation: fillProgress 2s ease-in-out forwards;
+            }
+        
+            .progress-line.html span { width: 95%; }
+.progress-line.css span { width: 90%; }
+.progress-line.bootstrap span { width: 90%; }
+.progress-line.javascript span { width: 89%; }
+
+:root {
+    --circle-radius: 60; /* Adjust this value to change the circle size */
+    --svg-size: 150px;   /* Adjust this for overall SVG size */
+}
+
+.radial-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: var(--svg-size);
+    height: var(--svg-size);
+    margin: 20px;
+}
+
+.radial-bar svg {
+    width: var(--svg-size);
+    height: var(--svg-size);
+}
+
+.progress-bar, .path {
+    fill: none;
+    stroke-width: 10;
+    cx: 50%;
+    cy: 50%;
+    r: var(--circle-radius);
+    stroke-linecap: round;
+}
+
+.progress-bar {
+    stroke: #ddd;
+}
+
+.path {
+    stroke: #4caf50;
+    stroke-dasharray: calc(2 * 3.1415 * var(--circle-radius));
+    stroke-dashoffset: calc(2 * 3.1415 * var(--circle-radius) * 0.1); /* Adjust based on percentage */
+}
+
+.percentage {
+    position: absolute;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.text {
+    text-align: center;
+    margin-top: 10px;
+}
+        
